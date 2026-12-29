@@ -1,0 +1,12 @@
+{
+  "kind": "tool",
+  "id": "martllm",
+  "name": "MartLLM",
+  "tagline": "One API key and MCP server for AI video, picture, music, speech and text models.",
+  "description": "MartLLM serves video, picture, music, speech and chat models behind one OpenAI-compatible API and one MCP server. Every media request is priced before it runs, and a request can carry its own max_cost. The keyless MCP server at https://api.martllm.com/mcp/public lists the models, shows each model's prices and options, and prices a request without an account. The signed-in server at https://api.martllm.com/mcp makes the videos and pictures with a MartLLM key on prepaid credit.",
+  "group": "AI & agents",
+  "category": "Agent tools and MCP",
+  "url": "https://martllm.com/?ref=agent:flisk",
+  "repo": "AL-Global-Org/martllm",
+  "mcp": { "transport": "http", "url": "https://api.martllm.com/mcp/public", "tools": ["list_models", "get_model", "quote"] }
+}
